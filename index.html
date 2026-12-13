@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="COFFEE HOUSE — авторская кофейня, кофе и свежая выпечка.">
+  <title>COFFEE HOUSE — место для хорошего кофе</title>
+  <link rel="icon" href="images/coffee-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="COFFEE HOUSE — на главную">
+      <img src="images/coffee-mark.svg" alt="" width="34" height="34">
+      <span>COFFEE<span class="brand-light">HOUSE</span></span>
+    </a>
+    <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false">☰</button>
+    <nav class="main-nav" aria-label="Основная навигация">
+      <a href="#home">Главная</a>
+      <a href="#about">О кофейне</a>
+      <a href="#gallery">Галерея</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">НЕ СПЕШИ. ПОЧУВСТВУЙ МОМЕНТ.</p>
+        <h1>Хороший день<br><em>начинается</em> с кофе.</h1>
+        <p class="hero-text">Загляните на чашку любимого напитка, свежую выпечку и несколько спокойных минут только для себя.</p>
+        <a class="button" href="#contacts">Найти нас <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="hero-art">
+        <img class="hero-photo" src="images/cafe-interior.webp" alt="Интерьер уютной кофейни с барной стойкой">
+      </div>
+      <div class="hero-bottom"><span>КАЧЕСТВЕННЫЕ ЗЁРНА</span><span>ЗАБОТА В КАЖДОЙ ДЕТАЛИ</span><span>УЮТНАЯ АТМОСФЕРА</span></div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="section-label">01 / О НАС</div>
+      <div class="about-grid">
+        <div>
+          <h2>Маленькая пауза<br>в большом городе.</h2>
+          <p>COFFEE HOUSE — это пространство, где не нужно торопиться. Мы придумали нашу кофейню как место для встреч, новых идей и тихих утренних ритуалов. Здесь можно начать рабочий день с чашки насыщенного эспрессо, встретиться с друзьями за капучино или просто спрятаться от городской суеты с книгой и десертом.</p>
+          <p>Мы внимательно относимся к каждой детали: подбираем зерно, следим за качеством приготовления и выбираем выпечку, которая идеально дополняет вкус кофе. Нам важно, чтобы каждый гость чувствовал себя желанным.</p>
+        </div>
+        <div class="about-card">
+          <span class="big-number">01</span>
+          <p>От первого аромата<br>до последнего глотка —<br><strong>с любовью к кофе.</strong></p>
+          <span class="card-line"></span>
+          <small>COFFEE HOUSE · EST. 2026</small>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery section" id="gallery">
+      <div class="section-label">02 / АТМОСФЕРА</div>
+      <div class="section-heading">
+        <h2>Вкусные моменты</h2>
+        <p>Немного того, за что мы любим кофейные паузы.</p>
+      </div>
+      <div class="gallery-grid">
+        <figure class="gallery-item gallery-large">
+          <img src="images/espresso-photo.webp" alt="Чашка свежего эспрессо">
+          <figcaption><span>01</span> Крепкий эспрессо</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="images/cappuccino.webp" alt="Капучино с молочной пеной">
+          <figcaption><span>02</span> Нежный капучино</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="images/fresh-pastries.webp" alt="Свежая выпечка и круассаны">
+          <figcaption><span>03</span> Свежая выпечка</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="images/cafe-interior.webp" alt="Интерьер кофейни">
+          <figcaption><span>04</span> Тёплое пространство</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="contact section" id="contacts">
+      <div class="section-label">03 / КОНТАКТЫ</div>
+      <div class="contact-grid">
+        <div>
+          <h2>Заглядывайте<br><em>на кофе.</em></h2>
+          <p class="contact-intro">Будем рады видеть вас. Напишите нам или оставьте сообщение через форму — мы свяжемся с вами.</p>
+          <div class="contact-details">
+            <p><span>ТЕЛЕФОН</span><a href="tel:+79991234567">+7 (999) 123-45-67</a></p>
+            <p><span>ПОЧТА</span><a href="mailto:hello@coffeehouse.example">hello@coffeehouse.example</a></p>
+            <p><span>АДРЕС</span><strong>Новорощинская улица, 4</strong></p>
+          </div>
+        </div>
+        <form class="contact-form" id="contact-form" novalidate>
+          <label for="name">Ваше имя</label>
+          <input id="name" name="name" type="text" placeholder="Как к вам обращаться?" required>
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="name@example.com" required>
+          <label for="message">Сообщение</label>
+          <textarea id="message" name="message" rows="4" placeholder="Напишите нам..." required></textarea>
+          <p class="form-status" id="form-status" aria-live="polite"></p>
+          <button class="button button-dark" type="submit">Отправить сообщение <span aria-hidden="true">↗</span></button>
+          <small class="form-hint">Учебный макет: форма проверяет поля и открывает почтовую программу пользователя.</small>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#home"><img src="images/coffee-mark.svg" alt="" width="30" height="30"><span>COFFEE<span class="brand-light">HOUSE</span></span></a>
+    <p>© <span id="year">2026</span> COFFEE HOUSE. Все права защищены.</p>
+    <div class="socials"><a href="https://vk.com/" target="_blank" rel="noopener noreferrer" aria-label="ВКонтакте">VK</a><a href="https://t.me/" target="_blank" rel="noopener noreferrer" aria-label="Telegram">TG</a></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
